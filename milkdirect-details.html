@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MilkDirect | Shivdatt Vanmane</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Tinos:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="details.css">
+</head>
+<body class="detail-body">
+    <nav class="detail-nav">
+        <div class="detail-nav-inner">
+            <a href="index.html#projects" class="back-link">&larr; Back to Portfolio</a>
+            <a href="index.html#contact" class="nav-cta">Contact Me</a>
+        </div>
+    </nav>
+
+    <header class="detail-hero">
+        <div class="detail-copy">
+            <span class="case-label">05 / FLUTTER &amp; SUPABASE</span>
+            <h1>MilkDirect</h1>
+            <p>
+                A hyperlocal farm-to-door fresh milk marketplace built with Flutter (Android, iOS, and Web) and
+                Supabase, featuring role-based authentication for Customers, Farmers/Milkmen, and Admins.
+            </p>
+            <div class="detail-actions">
+                <a href="#gallery" class="primary-action">View Screens &darr;</a>
+                <a href="index.html#projects" class="ghost-action">All Projects</a>
+            </div>
+        </div>
+        <div class="detail-visual">
+            <img src="milkdirect_imgs/milkdirect-desktop.png" alt="MilkDirect role selection screen on web">
+        </div>
+    </header>
+
+    <main class="detail-main">
+        <section class="case-section">
+            <h2>Project Architecture</h2>
+            <p>
+                MilkDirect connects local dairy farmers and milkmen directly with nearby households for daily fresh
+                milk subscriptions and doorstep deliveries. It enforces strict client-side and database-level role
+                separation, transactional registration RPCs, and tri-lingual localization across English, Hindi, and Marathi.
+            </p>
+        </section>
+
+        <section class="case-section case-grid">
+            <article class="case-card">
+                <h3>Tech Stack</h3>
+                <ul>
+                    <li>Flutter &amp; Dart (Android, iOS, Web)</li>
+                    <li>Supabase Auth &amp; PostgreSQL (`mk_` schema)</li>
+                    <li>Row-Level Security (RLS) &amp; transactional RPCs</li>
+                    <li>Provider state management &amp; SharedPreferences</li>
+                    <li>Material 3 custom Milk &amp; Farm design tokens</li>
+                </ul>
+            </article>
+            <article class="case-card">
+                <h3>Key Features</h3>
+                <ul>
+                    <li>Customer, Supplier (Farmer/Milkman), and Admin portals</li>
+                    <li>Wrong-role detection &amp; strict administrator access guard</li>
+                    <li>4-step Supplier Registration Wizard with PIN service areas</li>
+                    <li>Live password strength meter &amp; email verification flow</li>
+                    <li>Instant English (EN), Hindi (HI), and Marathi (MR) switching</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="case-section" id="gallery">
+            <h2>Application Screens</h2>
+            <p class="section-intro">Captured screens from the MilkDirect Flutter Web build across Customer, Supplier, and Admin flows.</p>
+            <div class="gallery-grid">
+                <figure class="gallery-item">
+                    <img src="milkdirect_imgs/milkdirect-welcome.png" alt="MilkDirect mobile role selection screen">
+                    <figcaption>Mobile Role Selection</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="milkdirect_imgs/milkdirect-customer-login.png" alt="MilkDirect customer sign in screen">
+                    <figcaption>Customer Sign In</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="milkdirect_imgs/milkdirect-customer-register.png" alt="MilkDirect customer registration form">
+                    <figcaption>Customer Registration &amp; Address</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="milkdirect_imgs/milkdirect-supplier-login.png" alt="MilkDirect farmer and milkman login">
+                    <figcaption>Farmer / Milkman Sign In</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="milkdirect_imgs/milkdirect-supplier-wizard.png" alt="MilkDirect 4-step supplier registration wizard">
+                    <figcaption>4-Step Supplier Onboarding Wizard</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="milkdirect_imgs/milkdirect-admin-login.png" alt="MilkDirect administrator access screen">
+                    <figcaption>Restricted Administrator Access</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a href="index.html" class="brand">SHIVDATT VANMANE</a>
+        <p>MilkDirect | Flutter &amp; Supabase Marketplace</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

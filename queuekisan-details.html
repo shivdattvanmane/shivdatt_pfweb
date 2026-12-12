@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QueueKisan | Shivdatt Vanmane</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Tinos:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="details.css">
+</head>
+<body class="detail-body">
+    <nav class="detail-nav">
+        <div class="detail-nav-inner">
+            <a href="index.html#projects" class="back-link">&larr; Back to Portfolio</a>
+            <a href="index.html#contact" class="nav-cta">Contact Me</a>
+        </div>
+    </nav>
+
+    <header class="detail-hero">
+        <div class="detail-copy">
+            <span class="case-label">06 / AGRI-TECH PLATFORM</span>
+            <h1>QueueKisan / KrushiDarpan</h1>
+            <p>
+                A multi-portal farmer procurement queue management system unifying a KrushiDarpan farmer web app
+                with React/Vite Counter Officer and Admin dashboards on a shared Supabase backend.
+            </p>
+            <div class="detail-actions">
+                <a href="#gallery" class="primary-action">View Screens &darr;</a>
+                <a href="index.html#projects" class="ghost-action">All Projects</a>
+            </div>
+        </div>
+        <div class="detail-visual">
+            <img src="queuekisan_imgs/live-queue.png" alt="QueueKisan live queue tracker screen">
+        </div>
+    </header>
+
+    <main class="detail-main">
+        <section class="case-section">
+            <h2>System Overview</h2>
+            <p>
+                QueueKisan reduces congestion at agricultural procurement centres by letting farmers select crops,
+                choose nearby centres, book time slots, and track their live token position in real time while
+                counter officers and administrators manage check-ins, weighing, procurement entries, and payments.
+            </p>
+        </section>
+
+        <section class="case-section case-grid">
+            <article class="case-card">
+                <h3>Tech Stack</h3>
+                <ul>
+                    <li>HTML, CSS &amp; JavaScript Farmer App (`KrushiDarpan`)</li>
+                    <li>React &amp; Vite Counter Officer &amp; Admin Dashboards</li>
+                    <li>Unified Role-Picker Login (`login/`)</li>
+                    <li>Supabase PostgreSQL, Auth &amp; RLS Policies</li>
+                    <li>Custom EN / HI / MR client-side i18n translator</li>
+                </ul>
+            </article>
+            <article class="case-card">
+                <h3>Key Features</h3>
+                <ul>
+                    <li>4-step crop, procurement centre, date &amp; slot booking</li>
+                    <li>Live queue position tracker with active token &amp; wait estimate</li>
+                    <li>Step-by-step procurement progress tracking</li>
+                    <li>Counter Officer check-in, produce entry &amp; payment status</li>
+                    <li>Admin monitoring across farmers, centres, slots &amp; payments</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="case-section" id="gallery">
+            <h2>User Interface Preview</h2>
+            <p class="section-intro">Screens from the QueueKisan unified login and KrushiDarpan farmer procurement workflow.</p>
+            <div class="gallery-grid">
+                <figure class="gallery-item">
+                    <img src="queuekisan_imgs/login-portal.png" alt="QueueKisan unified role login page">
+                    <figcaption>Unified Role Login Portal</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="queuekisan_imgs/farmer-dashboard.png" alt="QueueKisan farmer home dashboard">
+                    <figcaption>KrushiDarpan Farmer Dashboard</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="queuekisan_imgs/select-crop.png" alt="QueueKisan crop selection step">
+                    <figcaption>Step 1: Crop Selection</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="queuekisan_imgs/book-slot.png" alt="QueueKisan date and time slot booking">
+                    <figcaption>Step 3: Date &amp; Time Slot Booking</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="queuekisan_imgs/live-queue.png" alt="QueueKisan live queue tracker">
+                    <figcaption>Live Queue &amp; Token Progress</figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <img src="queuekisan_imgs/procurement-process.jpg" alt="QueueKisan procurement step timeline">
+                    <figcaption>Procurement Verification Timeline</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a href="index.html" class="brand">SHIVDATT VANMANE</a>
+        <p>QueueKisan / KrushiDarpan | Procurement Queue System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
